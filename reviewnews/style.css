@@ -4,7 +4,7 @@ Theme URI: https://afthemes.com/products/reviewnews/
 Author: AF themes
 Author URI: https://www.afthemes.com/
 Description: ReviewNews is a flexible WordPress theme designed for news websites, online magazines, blogs, business sites, and eCommerce projects. It includes a customizable header and footer builder compatible with the Block Editor (Gutenberg) and widely used page builders such as Elementor, Divi, and Brizy, allowing layout customization without code. The theme provides more than 50 starter site layouts, over 30 custom widgets, advanced block patterns, flexible layout options, AMP support, and WooCommerce compatibility. ReviewNews is developed following WordPress coding standards and supports responsive layouts, accessibility considerations, SEO-friendly structure, GDPR-related requirements, multilingual and RTL languages, making it suitable for a wide range of content-focused websites. Explore all features at https://afthemes.com/products/reviewnews
-Version: 2.0.11
+Version: 2.2.1
 Requires at least: 4.0
 Requires PHP: 5.0
 Tested up to: 7.1
@@ -621,10 +621,13 @@ body.aft-default-mode .ham.exit{background-color:transparent;}
     z-index: 9999;
     background-color: #fff;
     display: none;
-    position: fixed;
+    position: absolute;
     top: 100%;
     left: 0;
     width: 100%;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.3);
+    max-height: calc(100vh - 49px);
+    overflow: auto;
 }
 .main-navigation .menu .menu-mobile li {padding: 0;}
 .main-navigation .menu .menu-mobile li a {
@@ -769,23 +772,11 @@ body.aft-dark-mode #af-preloader {
     .main-navigation .menu > ul > li:first-child > ul {
         left: 0;
     }
-    .main-navigation .menu > ul > li:nth-child(7n + 13) > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 12) > ul ,
-	.main-navigation .menu > ul > li:nth-child(7n + 11) > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 10) > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 9) > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 8) > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 7) > ul {
+    .main-navigation .menu > ul > li:nth-child(n + 9) > ul {
         left: unset;
         right: 15px;
     }
-    .main-navigation .menu > ul > li:nth-child(7n + 13):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 12):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 11):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 10):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 9):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 8):last-child > ul ,
-    .main-navigation .menu > ul > li:nth-child(7n + 7):last-child > ul {
+    .main-navigation .menu > ul > li:nth-child(n + 9):last-child > ul {
         right: 0;
     }
     .main-navigation .menu > ul > li:focus-within > ul {
@@ -801,13 +792,7 @@ body.aft-dark-mode #af-preloader {
         background-color: #fff;
         display: none;
     }
-    .main-navigation .menu > ul > li:nth-child(7n + 13) > ul ul,
-    .main-navigation .menu > ul > li:nth-child(7n + 12) > ul ul,
-	.main-navigation .menu > ul > li:nth-child(7n + 11) > ul ul,
-    .main-navigation .menu > ul > li:nth-child(7n + 10) > ul ul,
-    .main-navigation .menu > ul > li:nth-child(7n + 9) > ul ul,
-    .main-navigation .menu > ul > li:nth-child(7n + 8) > ul ul,
-    .main-navigation .menu > ul > li:nth-child(7n + 7) > ul ul{
+    .main-navigation .menu > ul > li:nth-child(n + 9) > ul ul{
         left: unset;
         right: 100%;
     }
@@ -818,13 +803,7 @@ body.aft-dark-mode #af-preloader {
         padding-right: 5px;
         float: right;
     }
-    .main-navigation .menu > ul > li:nth-child(7n + 13) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 12) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 11) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 10) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 9) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 8) > ul li a:before,
-    .main-navigation .menu > ul > li:nth-child(7n + 7) > ul li a:before{
+    .main-navigation .menu > ul > li:nth-child(n + 9) > ul li a:before{
         transform: rotate(180deg);
         position: absolute;
         right: 15px;
@@ -960,10 +939,9 @@ body.aft-default-mode .entry-content a.comment-reply-link:hover{
 }
 .aft-dark-mode .entry-content a.comment-reply-link:hover,
 .aft-dark-mode .entry-content a,
-.aft-dark-mode a, .aft-dark-mode .entry-content a:visited {
+.aft-dark-mode a {
     color: #fff;
 }
-.aft-dark-mode .entry-content a:hover, .aft-dark-mode .entry-content a:focus, .aft-dark-mode .entry-content a:active ,
 a:hover, a:focus, a:active {
     color: #0047AB ;
     outline: 0;
@@ -1247,8 +1225,13 @@ header .mid-header div.custom-menu-link > a{padding-right: 12px;}
 :is(.aft-small-social-menu,.social-widget-menu.af-widget-body) ul li a[href*="yahoo.com"] { background-color: #720e9e; }
 :is(.aft-small-social-menu,.social-widget-menu.af-widget-body) ul li a[href*="spotify.com"] { background-color: #1ed760; }
 :is(.aft-small-social-menu,.social-widget-menu.af-widget-body) ul li a[href*="telegram.com"] { background-color: #24a1de; }
+:is(.aft-small-social-menu,.social-widget-menu.af-widget-body) ul li a[href*="bsky.app"] {background: #0f73ff;}
+:is(.aft-small-social-menu,.social-widget-menu.af-widget-body) ul li a[href*="linktr.ee"] {background: #42E661;}
 
 .aft-small-social-menu ul a:after, .social-widget-menu ul a:before { content: "\f35d"; }
+.aft-small-social-menu ul a[href*="bsky.app"]:after, .social-widget-menu ul a[href*="bsky.app"]:before { content: "\e930"; }
+.aft-small-social-menu ul a[href*="medium.com"]:after, .social-widget-menu ul a[href*="medium.com"]:before { content: "\e934"; }
+.aft-small-social-menu ul a[href*="linktr.ee"]:after, .social-widget-menu ul a[href*="linktr.ee"]:before { content: "\e931"; }
 .aft-small-social-menu ul a[href*="buffer.com"]:after, .social-widget-menu ul a[href*="buffer.com"]:before { content: "\e925"; }
 .aft-small-social-menu ul a[href*="snapchat.com"]:after, .social-widget-menu ul a[href*="snapchat.com"]:before { content: "\f2ad"; }
 .aft-small-social-menu ul a[href*="viber.com"]:after, .social-widget-menu ul a[href*="viber.com"]:before { content: "\e90c"; }
@@ -1298,7 +1281,7 @@ header .top-header .aft-small-social-menu ul li a:hover{opacity: .8;}
 --------------------------------------------------------------*/
 .topbar-date + .menu,
 .topbar-date + .top-navigation {
-    padding-left: 20px;
+    padding-left: 15px;
 }
 .topbar-date + .menu,
 .top-navigation {
@@ -1326,7 +1309,10 @@ header .top-header .aft-small-social-menu ul li a:hover{opacity: .8;}
 }
 span#topbar-time-wp,
 span#topbar-time {
-    margin: 0 10px;
+    margin: 0 0 0 15px;
+    min-width: 85px;
+    display: inline-block;
+    text-align:center;
 }
 .reviewnews-header .top-header {
     background-color: #C1121F;
@@ -1499,8 +1485,7 @@ input.search-field:focus{
 }
 .aft-dark-mode .wp-post-author-meta a,
 .aft-dark-mode .wp-post-author-meta a:visited,
-.aft-dark-mode .posts-author a,
-.aft-dark-mode .posts-author a:visited{
+.aft-dark-mode .posts-author a{
     color: #fff;
 }
 select {
@@ -3501,6 +3486,9 @@ article.aft-first-post-full .post-item-metadata.entry-meta + .read-img.read-bg-i
     border-radius: 15px;
     background-color: rgba(0, 0, 0, 0.3);
 }
+.entry-header .read-details .entry-meta span.item-metadata.posts-date {
+    padding-left: 10px;
+}
 .read-details .entry-meta span.item-metadata.posts-author,
 .read-details .entry-meta > span:not(:last-of-type),
 .read-details .entry-meta.author-links > span:not(:last-of-type),
@@ -5082,7 +5070,6 @@ body.aft-dark-mode .entry-content form.mc4wp-form input[type=email] {
 --------------------------------------------------------------*/
 /*single page default-----*/
 div.comments-area {padding: 20px;margin-bottom: 20px;}
-.single h3.awpa-title {margin: 0;}
 .single p:empty:before {display: none;}
 .header-title-wrapper{margin:0;padding-bottom: 0;}
 h1.page-title{margin-top: 0;margin-bottom: 20px;}
@@ -5135,6 +5122,12 @@ p a,
 .entry-content > :is(ul, ol, p:not(.has-link-color)) :is(a, a:visited){
     color: #0047AB;
 }
+.site-footer .color-pad,
+.aft-dark-mode .site-footer .color-pad,
+.aft-dark-mode p:not(.site-title) a:hover,
+.aft-dark-mode .entry-content > :is(ul,ol,p:not(.has-link-color)) :is(a,a:visited){
+    color: #fff;
+}
 p a,
 .post-description a:not(.aft-readmore),
 .wp-block-table a, p.logged-in-as a, .post-excerpt a, .comment-content a,
@@ -5159,8 +5152,6 @@ p a,
 .entry-content .wp-block-archives-list.wp-block-archives a:not(.has-text-color),
 .entry-content .wp-block-categories-list.wp-block-categories a:not(.has-text-color),
 :is(.wp-block-table,.comment-meta,p.logged-in-as,.post-excerpt,.comment-content) a:hover,
-.entry-content > [class*="wp-block-"] div.is-style-fill a:not(.has-text-color):hover,
-.entry-content > [class*="wp-block-"].is-style-fill a:not(.has-text-color):hover,
 .entry-content > :is(ul, ol, p) a:hover {
     border-width: 0;
 }
@@ -5301,8 +5292,7 @@ div.wp-block .editor-rich-text__editable code {
 .entry-content .wp-block-latest-comments,
 .entry-content .wp-block-cover, 
 .entry-content .wp-block-cover-image,
-.entry-content p,
-.entry-content [class^="wp-block-"] {
+.entry-content p {
     margin-top: 0;
     margin-bottom: 24px;
 }
@@ -5319,14 +5309,11 @@ div.wp-block .editor-rich-text__editable code {
 .entry-content .wp-block-query-pagination-numbers,
 .entry-content .wp-block-cover:last-child, 
 .entry-content .wp-block-cover-image:last-child,
-.entry-content p:last-child,
-.entry-content .wp-block-navigation-item [class^="wp-block-"],
-.entry-content [class^="wp-block-"]:last-child {
+.entry-content p:last-child {
     margin-bottom: 0;
 }
 .entry-content li[class^="wp-block-"] {margin-bottom: 5px;}
 .entry-content li[class^="wp-block-"]:last-child {margin-bottom: 14px;}
-.entry-content .wp-block-button:last-child{margin-bottom: 30px;}
 .entry-content section.reviewnews-author-bio {margin-top: 24px;}
 @media screen and (max-width: 480px){
     .entry-content .wp-block-media-text .wp-block-media-text__media
@@ -5385,6 +5372,7 @@ p.has-drop-cap:not(:focus):first-letter {
     padding-top: 1.71429em;
     padding-bottom: 1.71429em;
 }
+.aft-default-mode .wp-block-button.is-style-outline a {color: inherit;}
 .wp-block-image figcaption{text-align: center;}
 .blocks-gallery-item figcaption {font-weight: 400;}
 /** === File === */
@@ -5597,8 +5585,8 @@ div.wp-block-categories.wp-block-categories-dropdown label {
 }
 ul.wp-block-categories-list.wp-block-categories li, 
 ul.wp-block-archives-list.wp-block-archives li{
-    margin-bottom: 10px;
-    padding-bottom: 10px;
+    margin-bottom: 7px;
+    padding-bottom: 7px;
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
     font-size: 14px;
 }
@@ -5931,6 +5919,7 @@ a img.alignnone, .wp-caption.alignnone, .wp-caption.alignleft {margin: 5px 20px 
 }
 /* =WordPress Core
 -------------------------------------------------------------- */
+.wp-block-latest-posts.wp-block-latest-posts__list li{margin-top:0;}
 .wp-block-latest-posts.wp-block-latest-posts__list li,
 .wp-block-latest-comments li.wp-block-latest-comments__comment,
 .widget:not(.reviewnews_social_contacts_widget) ul.menu >li,
@@ -6729,9 +6718,15 @@ body.aft-dark-mode .widget ul.menu >li,
 body.aft-dark-mode .widget > ul > li{
     border-color: rgba(255, 255, 255, 0.2);
 }
+.aft-dark-mode .entry-content :is(a,a:visited):hover,
+.aft-dark-mode .entry-content .wp-block-heading a:hover,
+.aft-dark-mode .entry-content > ul :is(a, a:visited),
+.aft-dark-mode .entry-content > ol :is(a, a:visited),
+.aft-dark-mode .entry-content > p a,
 body.aft-dark-mode .reply a,
 body.aft-dark-mode.single span.tags-links a,
-.aft-dark-mode .banner-exclusive-posts-wrapper :is(a, a:visited),
+.aft-dark-mode .banner-exclusive-posts-wrapper a,
+.aft-dark-mode .banner-exclusive-posts-wrapper a:visited,
 body.aft-dark-mode .aft-comment-view-share > span > a,
 .aft-default-mode .site-footer .wp-block-archives-list.wp-block-archives a:not(.has-text-color),
 .aft-default-mode .site-footer .wp-block-latest-posts a:not(.has-text-color), 
@@ -6851,10 +6846,10 @@ body.aft-dark-mode .comment-meta a:hover {color: #0047AB;}
 footer.site-footer .wp-calendar-nav a,
 footer.site-footer .wp-block-latest-comments__comment-meta a,
 footer.site-footer .widget ul.menu >li a, 
-footer.site-footer .widget > ul > li a, 
+body footer.site-footer .widget > ul > li a, 
 footer.site-footer :is(.wp-block-tag-cloud,.tagcloud) a,
 footer.site-footer :is(.search-icon:visited,.search-icon:hover,.search-icon:focus,.search-icon:active),
-footer.site-footer :is(input,textarea,.color-pad),
+footer.site-footer :is(input,textarea),
 footer.site-footer ul.trail-items li a,
 footer.site-footer #wp-calendar caption,
 footer.site-footer .nav-links a,
@@ -7132,7 +7127,10 @@ article.latest-posts-grid .read-title h3,
     color: #1f1f1f;
 }
 body .reply a, a.comment-reply-link, #scroll-up,
-:is(.aft-default-mode, .aft-dark-mode) :is(input[type="button"],input[type="reset"],input[type="submit"],.inner-suscribe input[type=submit]),
+:is(.aft-default-mode, .aft-dark-mode) input[type="button"],
+:is(.aft-default-mode, .aft-dark-mode) input[type="reset"],
+:is(.aft-default-mode, .aft-dark-mode) input[type="submit"],
+:is(.aft-default-mode, .aft-dark-mode) .inner-suscribe input[type=submit],
 .btn-style1 :is(a:visited,a),
 .reviewnews-pagination .nav-links .page-numbers.current,
 article.sticky .read-single:before,
@@ -7145,7 +7143,10 @@ article.sticky .read-single:before,
     background-color: #C1121F ;
 }
 .aft-default-mode .entry-content > .wp-block-heading a:not(.has-link-color),
-.entry-content > :is(ul, ol, p:not(.has-link-color)) :is(a, a:visited),
+.entry-content > ul a,
+.entry-content > ol a,
+.entry-content > p a,
+.author-name a,
 .aft-default-mode p.logged-in-as a,
 .site-footer .secondary-footer a:hover,
 .aft-default-mode .widget > ul > li a:hover,
@@ -7179,11 +7180,19 @@ body.aft-dark-mode .is-style-outline a.wp-block-button__link:not(.has-text-color
 :is(.aft-default-mode, .aft-dark-mode) .is-style-fill a.wp-block-button__link:not(.has-background){
     background-color: #0047AB;
 }
+.aft-default-mode .wp-block-button.is-style-fill a:hover {
+    color: #fff;
+}
+.author-name a{text-decoration: underline;}
+.author-name a:hover{text-decoration: none;}
 .aft-dark-mode .wp-block-embed figcaption,
 .aft-dark-mode .blocks-gallery-caption,
 .aft-dark-mode .wp-block-calendar table,
 body .reply a,
-:is(.aft-default-mode, .aft-dark-mode) :is(button,input[type="button"],input[type="reset"],input[type="submit"]),
+:is(.aft-default-mode, .aft-dark-mode) button,
+:is(.aft-default-mode, .aft-dark-mode) input[type="button"],
+:is(.aft-default-mode, .aft-dark-mode) input[type="reset"],
+:is(.aft-default-mode, .aft-dark-mode) input[type="submit"],
 .read-img .trending-no,
 .trending-posts-vertical .trending-no,
 .aft-default-mode .btn-style1 a,
@@ -7217,7 +7226,8 @@ body .reply a,
 }
 .widget > ul > li .comment-author-link,
 .aft-default-mode :is(.page-title,h1.entry-title,.widget-title,.header-after1),
-.aft-default-mode .banner-exclusive-posts-wrapper :is(a,a:visited),
+.aft-default-mode .banner-exclusive-posts-wrapper a,
+.aft-default-mode .banner-exclusive-posts-wrapper a:visited,
 .aft-default-mode .featured-category-item .read-img a,
 .aft-default-mode .widget ul.menu >li a,
 .aft-default-mode .widget > ul > li a,
@@ -7614,9 +7624,9 @@ a.author-website:hover,
 }
 /* Wrapper for sticky sidebar version */
 .aft-dark-mode .site-footer .reviewnews-widget.widget_text a,
-.aft-default-mode .site-footer .widget_text :is(a,a:hover,a:visited),
-.aft-default-mode .site-footer .reviewnews-widget.widget_text :is(a,a:hover,a:visited),
-footer p:not([class*="wp-elements-"]) :is(a,a:visited){
+.aft-default-mode .site-footer .widget_text a,
+.aft-default-mode .site-footer .reviewnews-widget.widget_text a,
+body footer p:not([class*="wp-elements-"]) :is(a,a:visited){
     color: #fff;
 }
 /* tablepress css here */

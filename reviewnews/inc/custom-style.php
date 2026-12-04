@@ -99,6 +99,7 @@ if (!function_exists('reviewnews_custom_style')) {
             body .woocommerce-notices-wrapper .button:hover,
             body.woocommerce .single_add_to_cart_button.button:hover,
             body.woocommerce a.button.add_to_cart_button:hover,
+            body.aft-default-mode .entry-content .wc-block-cart__submit-button:hover,
             [class*="widget-title-fill-"] .reviewnews-widget .wp-block-search__label,
             [class*="widget-title-fill-"] .reviewnews-widget .wp-block-group .wp-block-heading,
             [class*="widget-title-fill-"] .wp_post_author_widget .widget-title .header-after,
@@ -118,13 +119,15 @@ if (!function_exists('reviewnews_custom_style')) {
             .widget-title-border-bottom .reviewnews-widget .wp-block-group .wp-block-heading::after,
             .widget-title-border-bottom .heading-line::before,
             .widget-title-border-bottom .wp-post-author-wrap .header-after::before,
-            .widget-title-border-bottom .aft-posts-tabs-panel .nav-tabs>li>a.active span::after,
-            :is(.aft-default-mode, .aft-dark-mode) .is-style-fill a.wp-block-button__link:not(.has-background),           
+            .widget-title-border-bottom .aft-posts-tabs-panel .nav-tabs>li>a.active span::after,          
             body:is(.aft-default-mode, .aft-dark-mode) .reply a,
             .aft-popular-taxonomies-lists span::before ,
             #loader-wrapper div, span.heading-line::before,
             .wp-post-author-wrap .header-after::before,
-            :is(.aft-default-mode, .aft-dark-mode) :is(input[type="button"],input[type="reset"],input[type="submit"],.inner-suscribe input[type=submit]),
+            :is(.aft-default-mode, .aft-dark-mode) input[type="button"],
+            :is(.aft-default-mode, .aft-dark-mode) input[type="reset"],
+            :is(.aft-default-mode, .aft-dark-mode) input[type="submit"],
+            :is(.aft-default-mode, .aft-dark-mode) .inner-suscribe input[type=submit],
             .woocommerce-product-search button[type="submit"],
             input.search-submit,.wp-block-search__button,a.comment-reply-link,
             .af-youtube-slider .af-video-wrap .af-bg-play i,
@@ -231,12 +234,16 @@ if (!function_exists('reviewnews_custom_style')) {
         <?php endif; ?>
 
         <?php if (!empty($link_color)) : ?>
+            body.aft-default-mode .author-name a,
+            body.aft-default-mode .entry-content > ul :is(a, a:visited), 
+            body.aft-default-mode .entry-content > ol :is(a, a:visited), 
+            body.aft-default-mode .entry-content > p:not(.has-link-color) :is(a, a:visited), 
+            body.aft-default-mode p:not(.site-title) a,
             body.aft-default-mode
             :is(.reviewnews-sponsor,.reviewnews-source,.widget_text,.comment-form,
             .comment-content,.post-excerpt,.wp-calendar-nav,p.logged-in-as) a,
             body.aft-default-mode .reviewnews-widget.widget_text a,
             body.aft-default-mode .reviewnews-widget .textwidget a,
-            body.aft-default-mode .entry-content > :is(ul,ol,p:not(.has-link-color)) a, 
             body.aft-default-mode #wp-calendar tbody :is(td#today,td a),
             body.aft-default-mode .entry-content .wp-block-heading:not(.has-link-color):not(.wp-block-post-title) a{
             color: <?php reviewnews_esc_custom_style($link_color) ?>;
@@ -244,6 +251,8 @@ if (!function_exists('reviewnews_custom_style')) {
         <?php endif; ?>
 
         <?php if (!empty($link_color_dark)) : ?>
+            body.aft-dark-mode .author-name a,
+            body.aft-dark-mode p:not(.site-title) a,
             body.aft-dark-mode
             :is(.reviewnews-sponsor,.reviewnews-source,.widget_text,.comment-form,
             .comment-content,.post-excerpt,.wp-calendar-nav,p.logged-in-as) a,
@@ -269,7 +278,8 @@ if (!function_exists('reviewnews_custom_style')) {
             body.aft-default-mode .widget ul.menu >li a:hover,
             body.aft-default-mode .widget > ul > li a:hover,
             body.aft-default-mode ul.trail-items li a:hover,
-            body.aft-default-mode .banner-exclusive-posts-wrapper :is(a,a:visited):hover,
+            .aft-default-mode .banner-exclusive-posts-wrapper a:hover,
+            .aft-default-mode .banner-exclusive-posts-wrapper a:visited:hover,
             body.aft-default-mode #secondary .reviewnews-widget ul[class*="wp-block-"] a:hover,
             body.aft-default-mode #secondary .reviewnews-widget ol[class*="wp-block-"] a:hover,
             body.aft-default-mode .entry-content > .wp-block-tag-cloud a:not(.has-text-color):hover,
@@ -296,6 +306,8 @@ if (!function_exists('reviewnews_custom_style')) {
         <?php endif; ?>
 
         <?php if (!empty($link_hover_color_dark)) : ?>
+            body.aft-dark-mode .entry-content .author-name a:hover,
+            body.aft-dark-mode p:not(.site-title) a:hover,
             body.aft-dark-mode .entry-content a:hover,
             body.aft-dark-mode .grid-design-default .read-title h3 a:hover,
             body.aft-dark-mode .list-style .read-title h3 a:hover,
@@ -307,7 +319,8 @@ if (!function_exists('reviewnews_custom_style')) {
             body.aft-dark-mode .widget ul.menu >li a:hover,
             body.aft-dark-mode .widget > ul > li a:hover,
             body.aft-dark-mode ul.trail-items li a:hover,
-            body.aft-dark-mode .banner-exclusive-posts-wrapper :is(a,a:visited):hover,
+            body.aft-dark-mode .banner-exclusive-posts-wrapper a:hover,
+            body.aft-dark-mode .banner-exclusive-posts-wrapper a:visited:hover,
             body.aft-dark-mode #secondary .reviewnews-widget ul[class*="wp-block-"] a:hover,
             body.aft-dark-mode #secondary .reviewnews-widget ol[class*="wp-block-"] a:hover,
             body.aft-dark-mode .entry-content > .wp-block-tag-cloud a:not(.has-text-color):hover,

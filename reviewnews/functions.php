@@ -297,7 +297,7 @@ function reviewnews_enqueue_block_editor_fonts() {
 
   wp_add_inline_style('reviewnews-editor-font', $inline_css);
 }
-add_action('enqueue_block_assets', 'reviewnews_enqueue_block_editor_fonts');
+add_action('enqueue_block_editor_assets', 'reviewnews_enqueue_block_editor_fonts');
 
 
 

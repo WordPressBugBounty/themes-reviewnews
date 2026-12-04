@@ -13,14 +13,16 @@
             "margin": true,
             "padding": true,
             "units": [
+                "%",
                 "px",
                 "em",
                 "rem",
                 "vh",
-                "vw"
+                "vw",
+                "dvh"
             ]
         },
-       "typography": {
+        "typography": {
             "fluid": true,
             "writingMode": true,
             "fontStyle": true,
@@ -151,6 +153,11 @@
             }
         },
         "elements": {
+            "heading": {
+                "typography": {
+                    "fontWeight": "700"
+                }
+            },
             "link": {
                 "typography": {
                     "textDecoration": "none"

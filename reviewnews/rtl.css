@@ -582,46 +582,22 @@ body.rtl .aft-small-social-menu ul li:not(:first-child) {
 		transform: rotate(180deg);
 		float: left;
 	}
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 13) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 12) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 11) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 10) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 9) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 8) > ul li a:before,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 7) > ul li a:before{
+    body.rtl .main-navigation .menu > ul > li:nth-child(n + 9) > ul li a:before{
         transform: rotate(0deg);
         position: static;
 		right: unset;
 		padding-left: 5px;
 		padding-right: 0;
     }
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 13) > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 12) > ul ,
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 11) > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 10) > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 9) > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 8) > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 7) > ul {
+    body.rtl .main-navigation .menu > ul > li:nth-child(n + 9) > ul {
         left: 15px;
         right: unset;
     }
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 13):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 12):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 11):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 10):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 9):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 8):last-child > ul ,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 7):last-child > ul {
+    body.rtl .main-navigation .menu > ul > li:nth-child(n + 9):last-child > ul {
 		left: 0;
 		right: unset;
     }
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 13) > ul ul,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 12) > ul ul,
-	body.rtl .main-navigation .menu > ul > li:nth-child(7n + 11) > ul ul,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 10) > ul ul,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 9) > ul ul,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 8) > ul ul,
-    body.rtl .main-navigation .menu > ul > li:nth-child(7n + 7) > ul ul{
+    body.rtl .main-navigation .menu > ul > li:nth-child(n + 9) > ul ul{
         left: 100%;
         right: unset;
     }
