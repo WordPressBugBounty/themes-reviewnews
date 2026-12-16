@@ -17,8 +17,12 @@ get_header(); ?>
 
                 <header class="header-title-wrapper1 entry-header-details">
                     <?php
-                    the_archive_title('<h1 class="page-title">', '</h1>');
-                    the_archive_description('<div class="archive-description">', '</div>');
+                    if ( is_author() && function_exists( 'awpa_get_author_archive_profile' ) ) {
+                        awpa_get_author_archive_profile();
+                    } else {
+                        the_archive_title('<h1 class="page-title">', '</h1>');
+                        the_archive_description('<div class="archive-description">', '</div>');
+                    }
                     ?>
                 </header><!-- .header-title-wrapper -->
                 <?php
