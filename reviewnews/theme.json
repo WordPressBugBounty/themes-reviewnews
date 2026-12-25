@@ -1,17 +1,42 @@
+
 {
-    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "$schema": "https://schemas.wp.org/wp/7.2/theme.json",
     "version": 3,
     "settings": {
         "appearanceTools": true,
         "useRootPaddingAwareAlignments": true,
         "layout": {
             "contentSize": "930px",
-            "wideSize": "1400px"
+            "wideSize": "1400px",
+            "allowEditing": true,
+            "allowCustomContentAndWideSize": true
+        },
+        "color": {
+            "background": true,
+            "text": true,
+            "link": true,
+            "heading": true,
+            "button": true,
+            "caption": true,
+            "custom": true,
+            "customGradient": true,
+            "customDuotone": true,
+            "defaultPalette": true,
+            "defaultGradients": true,
+            "defaultDuotone": true
+        },
+        "background": {
+            "backgroundImage": true,
+            "backgroundSize": true,
+            "gradient": true,
+            "backgroundClip": true
         },
         "spacing": {
             "blockGap": true,
             "margin": true,
             "padding": true,
+            "customSpacingSize": true,
+            "defaultSpacingSizes": false,
             "units": [
                 "%",
                 "px",
@@ -19,11 +44,57 @@
                 "rem",
                 "vh",
                 "vw",
-                "dvh"
+                "dvh",
+                "svh",
+                "lvh"
+            ],
+            "spacingSizes": [
+                {
+                    "name": "2X Small",
+                    "slug": "20",
+                    "size": "0.25rem"
+                },
+                {
+                    "name": "X Small",
+                    "slug": "30",
+                    "size": "0.5rem"
+                },
+                {
+                    "name": "Small",
+                    "slug": "40",
+                    "size": "0.75rem"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "50",
+                    "size": "1rem"
+                },
+                {
+                    "name": "Large",
+                    "slug": "60",
+                    "size": "1.5rem"
+                },
+                {
+                    "name": "X Large",
+                    "slug": "70",
+                    "size": "2rem"
+                },
+                {
+                    "name": "2X Large",
+                    "slug": "80",
+                    "size": "3rem"
+                },
+                {
+                    "name": "3X Large",
+                    "slug": "90",
+                    "size": "4rem"
+                }
             ]
         },
         "typography": {
             "fluid": true,
+            "customFontSize": true,
+            "defaultFontSizes": false,
             "writingMode": true,
             "fontStyle": true,
             "fontWeight": true,
@@ -36,27 +107,200 @@
             "textIndent": true,
             "dropCap": true,
             "textColumns": true,
-            "textShadow": true
+            "textShadow": true,
+            "defaultTextShadowPresets": false,
+            "fontSizes": [
+                {
+                    "name": "X Small",
+                    "slug": "x-small",
+                    "size": "0.75rem"
+                },
+                {
+                    "name": "Small",
+                    "slug": "small",
+                    "size": "0.875rem"
+                },
+                {
+                    "name": "Normal",
+                    "slug": "normal",
+                    "size": "1rem"
+                },
+                {
+                    "name": "Large",
+                    "slug": "large",
+                    "size": "1.25rem"
+                },
+                {
+                    "name": "X Large",
+                    "slug": "x-large",
+                    "size": "1.5rem"
+                },
+                {
+                    "name": "2X Large",
+                    "slug": "2x-large",
+                    "size": "2rem"
+                },
+                {
+                    "name": "3X Large",
+                    "slug": "3x-large",
+                    "size": "2.5rem"
+                },
+                {
+                    "name": "4X Large",
+                    "slug": "4x-large",
+                    "size": "3rem"
+                }
+            ],
+            "textShadowPresets": [
+                {
+                    "name": "Subtle",
+                    "slug": "subtle",
+                    "textShadow": "1px 1px 2px rgba(0, 0, 0, 0.15)"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "medium",
+                    "textShadow": "2px 2px 4px rgba(0, 0, 0, 0.25)"
+                },
+                {
+                    "name": "Strong",
+                    "slug": "strong",
+                    "textShadow": "3px 3px 6px rgba(0, 0, 0, 0.35)"
+                }
+            ]
+        },
+        "dimensions": {
+            "minHeight": true,
+            "minWidth": true,
+            "aspectRatio": true,
+            "defaultAspectRatios": false,
+            "aspectRatios": [
+                {
+                    "name": "Square",
+                    "slug": "square",
+                    "ratio": "1"
+                },
+                {
+                    "name": "Standard",
+                    "slug": "4-3",
+                    "ratio": "4/3"
+                },
+                {
+                    "name": "Landscape",
+                    "slug": "3-2",
+                    "ratio": "3/2"
+                },
+                {
+                    "name": "Widescreen",
+                    "slug": "16-9",
+                    "ratio": "16/9"
+                },
+                {
+                    "name": "Portrait",
+                    "slug": "3-4",
+                    "ratio": "3/4"
+                },
+                {
+                    "name": "Tall Portrait",
+                    "slug": "2-3",
+                    "ratio": "2/3"
+                }
+            ]
         },
         "border": {
             "color": true,
             "radius": true,
             "style": true,
-            "width": true
+            "width": true,
+            "radiusSizes": [
+                {
+                    "name": "Small",
+                    "slug": "small",
+                    "size": "3px"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "medium",
+                    "size": "6px"
+                },
+                {
+                    "name": "Large",
+                    "slug": "large",
+                    "size": "12px"
+                },
+                {
+                    "name": "Full",
+                    "slug": "full",
+                    "size": "999px"
+                }
+            ]
         },
         "shadow": {
-            "defaultPresets": true
+            "defaultPresets": false,
+            "presets": [
+                {
+                    "name": "Subtle",
+                    "slug": "subtle",
+                    "shadow": "0 1px 3px rgba(0, 0, 0, 0.08)"
+                },
+                {
+                    "name": "Medium",
+                    "slug": "medium",
+                    "shadow": "0 4px 12px rgba(0, 0, 0, 0.12)"
+                },
+                {
+                    "name": "Strong",
+                    "slug": "strong",
+                    "shadow": "0 8px 24px rgba(0, 0, 0, 0.16)"
+                }
+            ]
+        },
+        "position": {
+            "sticky": true
+        },
+        "lightbox": {
+            "enabled": false,
+            "allowEditing": true
+        },
+        "blockVisibility": {
+            "allowEditing": true
+        },
+        "blocks": {
+            "core/image": {
+                "lightbox": {
+                    "allowEditing": true
+                }
+            },
+            "core/button": {
+                "border": {
+                    "radius": true
+                },
+                "dimensions": {
+                    "width": true
+                }
+            },
+            "core/pullquote": {
+                "border": {
+                    "color": true,
+                    "radius": true,
+                    "style": true,
+                    "width": true
+                }
+            }
         },
         "custom": {
             "lineHeight": {
                 "flat": "1",
                 "tight": "1.2",
-                "normal": "1.5"
+                "normal": "1.5",
+                "relaxed": "1.7",
+                "loose": "1.9"
+            },
+            "transition": {
+                "fast": "150ms",
+                "normal": "250ms",
+                "slow": "400ms"
             }
-        },
-        "background": {
-            "backgroundImage": true,
-            "backgroundSize": true
         }
     },
     "styles": {
@@ -84,53 +328,6 @@
                     "fontSize": "0.75rem",
                     "fontWeight": "700",
                     "letterSpacing": "0.05em"
-                },
-                "core/table": {
-                    "border": {
-                        "color": "rgba(0, 0, 0, 0.1)",
-                        "style": "solid",
-                        "width": "1px"
-                    },
-                    "typography": {
-                        "fontSize": "0.9rem"
-                    },
-                    "elements": {
-                        "caption": {
-                            "typography": {
-                                "fontSize": "0.8rem",
-                                "fontStyle": "italic"
-                            }
-                        }
-                    }
-                },
-                "core/pullquote": {
-                    "border": {
-                        "top": {
-                            "width": "4px",
-                            "style": "solid",
-                            "color": "currentColor"
-                        },
-                        "bottom": {
-                            "width": "4px",
-                            "style": "solid",
-                            "color": "currentColor"
-                        }
-                    },
-                    "typography": {
-                        "fontSize": "1.5rem",
-                        "lineHeight": "1.2",
-                        "fontStyle": "italic"
-                    },
-                    "spacing": {
-                        "margin": {
-                            "top": "2em",
-                            "bottom": "2em"
-                        },
-                        "padding": {
-                            "top": "1em",
-                            "bottom": "1em"
-                        }
-                    }
                 }
             },
             "core/table": {
@@ -148,6 +345,35 @@
                             "fontSize": "0.8rem",
                             "fontStyle": "italic"
                         }
+                    }
+                }
+            },
+            "core/pullquote": {
+                "border": {
+                    "top": {
+                        "width": "4px",
+                        "style": "solid",
+                        "color": "currentColor"
+                    },
+                    "bottom": {
+                        "width": "4px",
+                        "style": "solid",
+                        "color": "currentColor"
+                    }
+                },
+                "typography": {
+                    "fontSize": "1.5rem",
+                    "lineHeight": "1.2",
+                    "fontStyle": "italic"
+                },
+                "spacing": {
+                    "margin": {
+                        "top": "2em",
+                        "bottom": "2em"
+                    },
+                    "padding": {
+                        "top": "1em",
+                        "bottom": "1em"
                     }
                 }
             }
