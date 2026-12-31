@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ReviewNews 2.1.0\n"
+"Project-Id-Version: ReviewNews 2.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/reviewnews\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T06:51:06+00:00\n"
+"POT-Creation-Date: 2026-12-30T17:32:15+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: reviewnews\n"
@@ -124,33 +124,33 @@ msgstr ""
 msgid "One-click Import, Header/Footer Builder, Multilingual Support! Powered by Elespare."
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:466
+#: admin-dashboard/admin_dashboard.php:467
 msgid "Are you sure you want to install this plugin?"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:467
+#: admin-dashboard/admin_dashboard.php:468
 #: admin-dashboard/rest-api/api-request.php:29
 msgid "Install Now"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:468
+#: admin-dashboard/admin_dashboard.php:469
 #: admin-dashboard/rest-api/api-request.php:74
 #: lib/tgm/class-tgm-plugin-activation.php:2726
 msgid "Activate"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:469
+#: admin-dashboard/admin_dashboard.php:470
 #: admin-dashboard/rest-api/api-request.php:70
 msgid "Activated"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:587
+#: admin-dashboard/admin_dashboard.php:589
 #: admin-dashboard/rest-api/api-request.php:104
 #: admin-dashboard/rest-api/class-admin-notice.php:144
 msgid "Get Starter Sites"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:592
+#: admin-dashboard/admin_dashboard.php:594
 #: admin-dashboard/rest-api/class-admin-notice.php:148
 #: admin-dashboard/src/components/blockspare.demo.js:13
 #: admin-dashboard/src/components/companion-demo.js:12
@@ -159,7 +159,7 @@ msgstr ""
 msgid "Get Started"
 msgstr ""
 
-#: admin-dashboard/admin_dashboard.php:593
+#: admin-dashboard/admin_dashboard.php:595
 #: admin-dashboard/rest-api/class-admin-notice.php:149
 msgid "The \"Get Started\" action will install/activate the Templatespare and Blockspare plugins for Starter Sites and Templates."
 msgstr ""
@@ -185,6 +185,27 @@ msgstr ""
 
 #: admin-dashboard/class-af-companion.php:112
 msgid "Performance Optimization, and Publisher Growth Tools!"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:39
+msgid "New"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:42
+msgid "AI Translate"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:44
+#, php-format
+msgid "AI Translate %s"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:94
+msgid "The AF Translate plugin should be updated to the latest version"
+msgstr ""
+
+#: admin-dashboard/class-af-translate.php:98
+msgid "Bulk AI translation, PO editor and POT generator and Language progress tracking!"
 msgstr ""
 
 #: admin-dashboard/rest-api/api-request.php:99
@@ -2727,6 +2748,18 @@ msgstr ""
 msgid "Post navigation"
 msgstr ""
 
+#: admin-dashboard/src/components/aftranslate-demo.js:12
+msgid "Start Translating with AI"
+msgstr ""
+
+#: admin-dashboard/src/components/aftranslate-demo.js:28
+msgid "Translate Your Website in Minutes with AI"
+msgstr ""
+
+#: admin-dashboard/src/components/aftranslate-demo.js:31
+msgid "Translate themes, plugins, and JavaScript with OpenAI, Claude, DeepL, or Gemini. Manage PO files, generate POT files, and track translation progress — all in one place using AF Translate plugin."
+msgstr ""
+
 #: admin-dashboard/src/components/blockspare.demo.js:18
 msgid "Update Blockspare Pro"
 msgstr ""
@@ -3295,4 +3328,164 @@ msgstr ""
 
 #: admin-dashboard/src/components/templatespare-demo.js:28
 msgid "Easy Website Building with Zero Code"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "3X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "4X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Text shadow name"
+msgid "Subtle"
+msgstr ""
+
+#: theme.json
+msgctxt "Text shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Text shadow name"
+msgid "Strong"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Square"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Standard"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Landscape"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Widescreen"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Portrait"
+msgstr ""
+
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Tall Portrait"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Full"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Subtle"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Strong"
 msgstr ""
